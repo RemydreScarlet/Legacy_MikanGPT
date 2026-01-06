@@ -188,3 +188,11 @@ dataset.csv
 *.mp3
 *.jsonl
 *.csv
+
+# MikanGPT specific
+config.yaml
+output/
+*.pth
+autoencoder.pth
+model_weight.pth
+
